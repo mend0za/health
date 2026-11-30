@@ -70,7 +70,8 @@ Language: 	russian
 Полный двухнедельный протокол, семь конкретных шагов с привязкой к дням.
 
 С дополнениями из 
-1. [Видео: Как убрать висцеральный жир и живот](https://www.youtube.com/watch?v=pS_erBdp4Ic) 2. [Статья: Мелатонин при диабете и ожирении показан](https://elementy.ru/nauchno-populyarnaya_biblioteka/435344/Melatonin_pri_diabete_i_ozhirenii_pokazan)
+1. [Видео: Как убрать висцеральный жир и живот](https://www.youtube.com/watch?v=pS_erBdp4Ic) 
+2. [Статья: Мелатонин при диабете и ожирении показан](https://elementy.ru/nauchno-populyarnaya_biblioteka/435344/Melatonin_pri_diabete_i_ozhirenii_pokazan)
 3. [ Видео : Доктор Вялов - Ты завтракаешь неправильно и не тем ](https://youtu.be/1YVlkEdTu1U) - о рекомендуемом содержании завтрака
 4. [ Видео : Ярослав Брин  - ]( ) - о дефиците калорий и аккумуляции жира напрямую в жир
 
